@@ -12,6 +12,13 @@ A physical laundry + cafe shop needs daily accountability on low-cost Android ph
 - **Run everything in one counter app**: Self-service laundry, Full Service bundles, side supplies inventory, Cafe POS, serialized loyalty stamp cards, expense receipts, and thermal USB receipt printing.
 - **Work 100% offline, sync automatically online**: Zero lost transactions when shop Wi-Fi drops, with instant multi-device sync and Telegram day-close reports when connected.
 
+### What the Live App Looks Like
+
+| Counter Operations | Owner Oversight |
+| :---: | :---: |
+| ![Counter POS](../assets/screenshots/02-counter-pos.png) | ![Admin Dashboard](../assets/screenshots/03-admin-dashboard.png) |
+| *Attendant Counter POS (`Log Use`, Cafe, Record Counter, Expenses)* | *Owner Dashboard Overview & Live Tallied Revenue* |
+
 ---
 
 ## 2. Architecture & Tech Stack Choices

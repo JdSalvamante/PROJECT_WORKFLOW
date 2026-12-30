@@ -26,6 +26,28 @@ This repository captures the **exact two-stage engineering workflow** we built a
 
 ---
 
+## Inside the Live System (Website Screenshots)
+
+> All screenshots below are captured directly from the live web application running with sample demo shop data.
+
+<p align="center">
+  <img src="./assets/screenshots/03-admin-dashboard.png" alt="Owner Admin Dashboard Overview" width="100%" />
+  <br />
+  <em><strong>Admin Shop Overview</strong> — Real-time Grand Total Revenue, Cash in Drawer (after paid-outs), GCash/QR Expected, Laundry vs. Cafe breakdown, Low Stock alerts, and Monthly P&amp;L.</em>
+</p>
+
+| Counter POS (`Log Use`) | Day Close Reconciliation |
+| :---: | :---: |
+| <img src="./assets/screenshots/02-counter-pos.png" alt="Counter POS Log Use" width="100%" /> | <img src="./assets/screenshots/05-day-close.png" alt="Day Close Reconciliation" width="100%" /> |
+| *One-tap washer/dryer logging, Full Service bundles, Side Sales, Cafe POS & live sync indicator.* | *Automated TALLIED check, cash drawer paid-out reconciliation & Staff Shift Cash Accountability.* |
+
+| Expenses &amp; QR Verification Console | Staff PIN Login Gate |
+| :---: | :---: |
+| <img src="./assets/screenshots/04-expenses-qr.png" alt="Expenses and QR Verification Console" width="100%" /> | <img src="./assets/screenshots/01-login.png" alt="Staff PIN Login Screen" width="100%" /> |
+| *Per-date audit view matching cash-drawer expenses and multi-bank / QRPh payment records.* | *Fast touch-friendly 4-digit PIN gate (extended in v5.0 with pre-registered Google Login for Admin &amp; Manager).* |
+
+---
+
 ## The Full Pipeline at a Glance
 
 ```mermaid
