@@ -4,9 +4,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Workflow-Multi--Agent%20Skill%20Pipeline-0f766e?style=for-the-badge" alt="Multi-Agent Skill Pipeline" />
+  <img src="https://img.shields.io/badge/Skills-33%20Included-0284c7?style=for-the-badge" alt="33 Included Skills" />
   <img src="https://img.shields.io/badge/Model%20Split-~50%25%20Pro%20%2F%2050%25%20Flash-1d4ed8?style=for-the-badge" alt="Balanced Model Split" />
   <img src="https://img.shields.io/badge/Verification-4%20Parallel%20F--Gates-7c3aed?style=for-the-badge" alt="4 Parallel Gates" />
-  <img src="https://img.shields.io/badge/Stack-Offline%20PWA%20%2B%20Bun%20%2B%20SQLite%20%2B%20APK-334155?style=for-the-badge" alt="Stack" />
 </p>
 
 <p align="center">
@@ -82,6 +82,7 @@ flowchart TD
 | **Understand the whole system from idea to production** | [00 — System Blueprint Overview](./guides/00-system-blueprint-overview.md) -> [06 — Production & Deployment Playbook](./guides/06-production-and-deployment-playbook.md) |
 | **Replicate our AI agent planning & execution workflow** | [01 — Planning Pipeline](./guides/01-planning-pipeline.md) -> [02 — Execution & QA Pipeline](./guides/02-execution-and-qa-pipeline.md) -> [03 — Model Delegation & Skills](./guides/03-model-delegation-and-skills.md) |
 | **Copy-paste prompts & templates into your own project right now** | [04 — Reusable Prompts & Templates](./guides/04-reusable-prompts-and-templates.md) |
+| **Install all 33 reusable AI skills directly into your setup** | [skills/README.md — Full 33-Skill Library](./skills/README.md) |
 | **See real proof of bugs caught before coding started** | [05 — LVS Case Study (v4.8, v4.9 & v5.0)](./guides/05-lvs-case-study.md) |
 
 ---
@@ -97,6 +98,14 @@ flowchart TD
 | `04` | [04-reusable-prompts-and-templates.md](./guides/04-reusable-prompts-and-templates.md) | Ready-to-use prompts for discovery, planning, execution, and debugging, plus Markdown skeletons for plans and assignments. |
 | `05` | [05-lvs-case-study.md](./guides/05-lvs-case-study.md) | Real release metrics (`395/395` `bun test` + `278/278` store tests), 8 high-severity bugs caught by `Metis` & `Momus` before coding, and permanent invariants. |
 | `06` | [06-production-and-deployment-playbook.md](./guides/06-production-and-deployment-playbook.md) | Local testing without live paid APIs, PWA cache bumps, pinned Android APK signing, Railway Docker deployment, env vars, and post-deploy checks. |
+
+---
+
+## Included Skills Library (`skills/` — 33 Ready-to-Use Skills)
+
+This repository includes the full set of **33 modular skills** powering the workflow—from `prometheus`, `explore`, `metis`, `curator`, `momus`, and `atlas` to `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `code-review-skill`, `frontend-design`, and `multimodal-looker`.
+
+Browse the categorized catalog and installation instructions in **[skills/README.md](./skills/README.md)**.
 
 ---
 
