@@ -81,6 +81,7 @@ flowchart TD
 |---|---|
 | **Understand the whole system from idea to production** | [00 — System Blueprint Overview](./guides/00-system-blueprint-overview.md) -> [06 — Production & Deployment Playbook](./guides/06-production-and-deployment-playbook.md) |
 | **Replicate our AI agent planning & execution workflow** | [01 — Planning Pipeline](./guides/01-planning-pipeline.md) -> [02 — Execution & QA Pipeline](./guides/02-execution-and-qa-pipeline.md) -> [03 — Model Delegation & Skills](./guides/03-model-delegation-and-skills.md) |
+| **See exact agent choreography, prompts & real wave orchestration** | [orchestration/README.md — Multi-Agent Orchestration Playbook](./orchestration/README.md) |
 | **Copy-paste prompts & templates into your own project right now** | [04 — Reusable Prompts & Templates](./guides/04-reusable-prompts-and-templates.md) |
 | **Install all 33 reusable AI skills directly into your setup** | [skills/README.md — Full 33-Skill Library](./skills/README.md) |
 | **See real proof of bugs caught before coding started** | [05 — LVS Case Study (v4.8, v4.9 & v5.0)](./guides/05-lvs-case-study.md) |
@@ -106,6 +107,15 @@ flowchart TD
 This repository includes the full set of **33 modular skills** powering the workflow—from `prometheus`, `explore`, `metis`, `curator`, `momus`, and `atlas` to `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `code-review-skill`, `frontend-design`, and `multimodal-looker`.
 
 Browse the categorized catalog and installation instructions in **[skills/README.md](./skills/README.md)**.
+
+---
+
+## Multi-Agent Orchestration Kit (`orchestration/`)
+
+Want to see the exact turn-by-turn agent choreography, file-lock contracts, retry/escalation rules, and copy-paste delegation prompts?
+- **[orchestration/README.md](./orchestration/README.md)** — Sequence diagram, 4 orchestration patterns (Fan-Out Discovery, Parallel Review Loop, Disjoint-Ownership Waves, Unanimous F1–F4 Gates), subagent brief anatomy, and escalation state machine.
+- **[orchestration/prompt-pack.md](./orchestration/prompt-pack.md)** — Ready-to-use delegation briefs for `Explore`, `Metis`, `Curator`, `Momus`, parallel `Wave Workers`, and `F1–F4`.
+- **[orchestration/example-v50-assignments.md](./orchestration/example-v50-assignments.md)** — Real sanitized 5-wave, 11-item (`6 pro` / `5 flash`) orchestration matrix from LVS v5.0.
 
 ---
 
