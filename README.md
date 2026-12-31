@@ -13,6 +13,10 @@
   <strong>A battle-tested reference kit showing how a real offline-first POS, sync backend, and signed Android APK went from rough idea to live production using structured AI agent planning, adversarial review, parallel wave execution, and 4-gate verification.</strong>
 </p>
 
+> [!TIP]
+> **New to AI workflows or coding? Start here first!**
+> Read **[1st Phase: Planning (2-Minute Beginner Guide + Vocabulary)](./guides/1st-phase-planning-beginner.md)** — short, simple plain English with a mini dictionary for every tech word.
+
 ---
 
 ## Why This Repo Exists
@@ -79,6 +83,7 @@ flowchart TD
 
 | If You Want To... | Start With |
 |---|---|
+| **Start as a total beginner (short + plain-English vocabulary)** | **[1st Phase: Planning (Beginner Friendly)](./guides/1st-phase-planning-beginner.md)** |
 | **Understand the whole system from idea to production** | [00 — System Blueprint Overview](./guides/00-system-blueprint-overview.md) -> [06 — Production & Deployment Playbook](./guides/06-production-and-deployment-playbook.md) |
 | **Replicate our AI agent planning & execution workflow** | [01 — Planning Pipeline](./guides/01-planning-pipeline.md) -> [02 — Execution & QA Pipeline](./guides/02-execution-and-qa-pipeline.md) -> [03 — Model Delegation & Skills](./guides/03-model-delegation-and-skills.md) |
 | **See exact agent choreography, prompts & real wave orchestration** | [orchestration/README.md — Multi-Agent Orchestration Playbook](./orchestration/README.md) |
@@ -92,6 +97,7 @@ flowchart TD
 
 | # | Guide | Focus |
 |---|---|---|
+| `START` | **[1st-phase-planning-beginner.md](./guides/1st-phase-planning-beginner.md)** | **1st Phase: Planning (Beginner Guide)** — 2-minute plain-English intro to planning before coding, plus a simple vocabulary table for every tech word. |
 | `00` | [00-system-blueprint-overview.md](./guides/00-system-blueprint-overview.md) | Real-world shop problem, offline-first architecture, tech stack rationale (ES5 SPA + PWA + Bun/SQLite + Android APK), repo map, and v1–v5.0 evolution. |
 | `01` | [01-planning-pipeline.md](./guides/01-planning-pipeline.md) | Stage A: `Prometheus -> Explore -> Metis -> Curator -> Momus`, draft lifecycle, and pre-code approval checklist. |
 | `02` | [02-execution-and-qa-pipeline.md](./guides/02-execution-and-qa-pipeline.md) | Stage B: `Atlas` parallel waves, mutually exclusive file ownership, 4-phase per-task QA, `flash -> pro` escalation, and `F1–F4` release gates. |
