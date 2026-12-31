@@ -84,6 +84,27 @@ Whenever you see these words in the rest of this repo, here is what they really 
 
 ---
 
+## Watch & Learn (Verified Beginner Resources)
+
+> **Best way to start:** Watch just the **first 2 videos** so you do not get overwhelmed.
+
+### Step A — What Is an AI Agent?
+1. [AI Agents Explained: A Complete Beginner's Guide (YouTube — Oxylabs)](https://www.youtube.com/watch?v=F0oOqtpY9Ps) — Simple difference between a normal chatbot and an AI agent.
+2. [IBM Technology: AI Agents Explained (YouTube Playlist)](https://www.youtube.com/playlist?list=PLOspHqNVtKAB6AzNie7BrFhbg4dv4Gfz8) — Short whiteboard explainers with zero heavy jargon.
+
+### Step B — Why Plan Before Coding?
+3. [How to Plan AI Apps Properly Before You Code: Spec vs One-Shot AI Coding (YouTube — Unlearn)](https://www.youtube.com/watch?v=0aJYGmngu4Y) — Side-by-side comparison showing why planning first beats one-shot prompting.
+4. [Beginner's Guide to Spec-Driven Development (YouTube — Philipp Lackner)](https://www.youtube.com/watch?v=9MImID9o8MQ) — Step-by-step intro to turning an idea into a written plan before coding.
+5. [Full Walkthrough: Workflow for AI Coding — Matt Pocock (YouTube — AI Engineer)](https://www.youtube.com/watch?v=-QFHIoCo-Ko) — Covers asking clarifying questions ("grill sessions"), researching files, and slicing work into small steps.
+6. [Full Course: Spec-Driven Development with Coding Agents (YouTube — DeepLearningAI)](https://www.youtube.com/watch?v=hy8UstR2NEg) — Deeper course when you are ready to level up.
+
+### Step C — Free Short Reading Guides
+- [Google Cloud: What Is Prompt Engineering?](https://cloud.google.com/discover/what-is-prompt-engineering) — 5-minute intro to writing clear AI instructions.
+- [Google Prompting Guide 101 (Free PDF)](https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final.pdf) — Easy formula (`Persona + Task + Context + Format`).
+- [Anthropic: Building Effective AI Agents](https://resources.anthropic.com/building-effective-ai-agents) — The engineering playbook behind our planner + worker + checker workflow.
+
+---
+
 ## Ready for the Next Step?
 - Want to see what the finished app looks like? -> [00 — System Blueprint Overview](./00-system-blueprint-overview.md)
 - Want the deeper version of Phase 1? -> [01 — Planning Pipeline](./01-planning-pipeline.md)
